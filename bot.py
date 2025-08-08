@@ -7,9 +7,9 @@ from aiogram.filters import CommandStart
 from telethon.sync import TelegramClient
 from telethon.errors import UsernameNotOccupiedError, UsernameInvalidError
 
-API_ID = 22052116
-API_HASH = '549fa0598e88a83fec7819a691e2a558'
-BOT_TOKEN = '8376695059:AAEHprZ5YbMO8zxptAnwQOFaLImYsYYLIvE'
+API_ID = ВАШ ID
+API_HASH = 'ВАШ'
+BOT_TOKEN = 'ВАШ'
 
 client = TelegramClient("user_session", API_ID, API_HASH)
 bot = Bot(token=BOT_TOKEN, parse_mode=ParseMode.MARKDOWN)
